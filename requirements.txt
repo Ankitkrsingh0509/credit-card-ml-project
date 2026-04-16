@@ -14,7 +14,7 @@ scikit-learn>=1.3.0
 imbalanced-learn>=0.11.0
 
 # Deep Learning
-tensorflow>=2.13.0
+# tensorflow>=2.13.0 (Removed to support deployment on Streamlit Cloud lacking py3.14 wheel)
 
 # Dashboard
 streamlit>=1.28.0
